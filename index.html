@@ -1,0 +1,357 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="D Leo Comunicaciones: reparación, venta y desbloqueo de celulares.">
+    <title>D Leo Comunicaciones | Tecnología y Servicio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVEGACIÓN -->
+    <header>
+        <nav class="navbar container">
+
+            <a href="#inicio" class="logo">
+                <img class="logo-img" src="./Logo.jpg.png" alt="Logo D Leo Comunicaciones">
+                <span>D LEO <strong>COMUNICACIONES</strong></span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#productos">Venta de celulares</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <!-- INICIO -->
+    <section class="hero" id="inicio">
+
+        <div class="hero-content container">
+
+            <div class="hero-text">
+                <span class="subtitle">TECNOLOGÍA Y CONFIANZA</span>
+
+                <h1>
+                    Tu celular en las mejores manos
+                    <span>D Leo Comunicaciones</span>
+                </h1>
+
+                <p>
+                    Ofrecemos reparación, venta y desbloqueo de celulares.
+                    Calidad, responsabilidad y atención personalizada
+                    para mantenerte siempre conectado.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#servicios" class="btn btn-primary">
+                        Nuestros servicios
+                    </a>
+
+                    <a href="https://wa.me/18092593527" target="_blank" rel="noopener" class="btn btn-outline">
+                        <i class="fab fa-whatsapp"></i> Contáctanos
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=700"
+                     alt="Teléfono inteligente">
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section class="section container" id="servicios">
+
+        <div class="section-title">
+            <span>LO QUE HACEMOS</span>
+            <h2>Nuestros servicios</h2>
+            <p>Soluciones tecnológicas para tus dispositivos.</p>
+        </div>
+
+        <div class="cards">
+
+            <!-- REPARACIÓN -->
+            <article class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-screwdriver-wrench"></i>
+                </div>
+
+                <h3>Reparación de celulares</h3>
+
+                <p>
+                    Servicio técnico para solucionar problemas de funcionamiento
+                    de tu dispositivo.
+                </p>
+
+                <a href="https://wa.me/18092593527?text=Hola%2C%20quiero%20solicitar%20una%20reparaci%C3%B3n%20para%20mi%20celular."
+                   target="_blank" rel="noopener noreferrer" class="service-button">
+                    Solicitar reparación →
+                </a>
+            </article>
+
+            <!-- VENTA -->
+            <article class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-mobile-screen-button"></i>
+                </div>
+
+                <h3>Venta de celulares</h3>
+
+                <p>
+                    Encuentra dispositivos móviles para tus necesidades y preferencias.
+                </p>
+
+                <a href="#productos" class="service-button">
+                    Ver celulares →
+                </a>
+            </article>
+
+            <!-- DESBLOQUEO -->
+            <article class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-lock-open"></i>
+                </div>
+
+                <h3>Desbloqueo de celulares</h3>
+
+                <p>
+                    Asistencia para desbloqueo y configuración de dispositivos compatibles.
+                </p>
+
+                <a href="https://wa.me/18092593527?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20desbloqueo%20de%20celulares."
+                   target="_blank" rel="noopener noreferrer" class="service-button">
+                    Solicitar información →
+                </a>
+            </article>
+
+            <!-- ACCESORIOS -->
+            <article class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-headphones"></i>
+                </div>
+
+                <h3>Accesorios</h3>
+
+                <p>
+                    Accesorios y complementos para proteger y aprovechar tu celular.
+                </p>
+
+                <a href="https://wa.me/18092593527?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20los%20accesorios."
+                   target="_blank" rel="noopener noreferrer" class="service-button">
+                    Consultar accesorios →
+                </a>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- CATÁLOGO DINÁMICO -->
+    <section class="section products-section" id="productos">
+
+        <div class="container">
+
+            <div class="section-title">
+                <span>NUESTRO CATÁLOGO</span>
+                <h2>Venta de celulares</h2>
+                <p>Encuentra tu próximo teléfono al mejor precio.</p>
+            </div>
+
+            <!-- BUSCADOR Y FILTROS -->
+              <div class="product-filters">
+
+    <div class="search-box">
+        <i class="fas fa-search"></i>
+        <input
+            type="search"
+            id="searchProduct"
+            placeholder="Buscar celular por nombre o modelo..."
+            autocomplete="off"
+        >
+    </div>
+
+    <select id="filterBrand">
+        <option value="">Todas las marcas</option>
+    </select>
+
+    <select id="filterAvailability">
+        <option value="">Todas las existencias</option>
+        <option value="disponible">Disponibles</option>
+        <option value="agotado">Agotados</option>
+    </select>
+
+    <select id="sortPrice">
+        <option value="">Ordenar por precio</option>
+        <option value="asc">Menor a mayor</option>
+        <option value="desc">Mayor a menor</option>
+    </select>
+
+    <button type="button" id="clearFilters">
+        <i class="fas fa-rotate-left"></i>
+        Ver todos
+    </button>
+
+</div>
+
+<!-- CONTADOR DE PRODUCTOS -->
+<p id="productsCount" class="products-count"></p>
+
+<!-- PRODUCTOS -->
+<div class="products" id="productsContainer">
+    <p id="loadingProducts">Cargando productos...</p>
+</div>
+            <!-- PRODUCTOS -->
+            <div class="products" id="productsContainer">
+                <p id="loadingProducts">Cargando productos...</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- NOSOTROS -->
+    <section class="section container" id="nosotros">
+
+        <div class="about">
+
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1526738549149-8e07eca6c147?w=800"
+                     alt="Servicio técnico de celulares">
+            </div>
+
+            <div class="about-text">
+                <span class="subtitle">CONÓCENOS</span>
+                <h2>Sobre D Leo Comunicaciones</h2>
+
+                <p>
+                    Somos un negocio dedicado al mundo de la tecnología,
+                    especializado en la reparación, venta y desbloqueo
+                    de teléfonos celulares.
+                </p>
+
+                <p>
+                    Nuestro objetivo es brindar soluciones confiables,
+                    atención de calidad y un servicio que responda
+                    a las necesidades de nuestros clientes.
+                </p>
+
+                <div class="about-feature">
+                    <i class="fas fa-check-circle"></i>
+                    Atención personalizada
+                </div>
+
+                <div class="about-feature">
+                    <i class="fas fa-check-circle"></i>
+                    Servicio técnico
+                </div>
+
+                <div class="about-feature">
+                    <i class="fas fa-check-circle"></i>
+                    Compromiso y responsabilidad
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="section contact-section" id="contacto">
+
+        <div class="container">
+
+            <div class="section-title">
+                <span>ESTAMOS PARA AYUDARTE</span>
+                <h2>Contáctanos</h2>
+                <p>Estamos disponibles para atender tus consultas.</p>
+            </div>
+
+            <div class="contact-grid">
+
+                <div class="contact-card">
+                    <i class="fab fa-whatsapp"></i>
+                    <h3>WhatsApp</h3>
+                    <p>+1 (809) 259-3527</p>
+                    <a href="https://wa.me/18092593527" target="_blank" rel="noopener">Enviar mensaje</a>
+                </div>
+
+                <div class="contact-card">
+                    <i class="fab fa-instagram"></i>
+                    <h3>Instagram</h3>
+                    <p>Síguenos en nuestras redes.</p>
+                    <a href="https://www.instagram.com/dleo.comunicaciones/" target="_blank" rel="noopener">Visitar Instagram</a>
+                </div>
+
+                <div class="contact-card">
+                    <i class="fas fa-location-dot"></i>
+                    <h3>Ubicación</h3>
+                    <p>Visítanos en nuestro establecimiento.</p>
+                    <a href="https://maps.app.goo.gl/5z1BMDrhnjr8AWR77" target="_blank" rel="noopener">Ver ubicación</a>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <div class="container footer-content">
+
+            <a href="#inicio" class="footer-logo">D LEO COMUNICACIONES</a>
+
+            <p>Tu tecnología, nuestra responsabilidad.</p>
+
+            <div class="social-links">
+                <a href="https://wa.me/18092593527" aria-label="WhatsApp" target="_blank" rel="noopener">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+
+                <a href="https://www.instagram.com/dleo.comunicaciones/" aria-label="Instagram" target="_blank" rel="noopener">
+                    <i class="fab fa-instagram"></i>
+                </a>
+            </div>
+
+            <p class="copyright">
+                © <span id="year"></span> D Leo Comunicaciones. Todos los derechos reservados.
+            </p>
+
+        </div>
+    </footer>
+
+    <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+    <a href="https://wa.me/18092593527" class="whatsapp-float"
+       target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- CONEXIÓN CON SUPABASE -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase.js"></script>
+
+    <!-- CATÁLOGO DINÁMICO -->
+    <script src="catalogo.js"></script>
+
+    <!-- FUNCIONES DE LA PÁGINA -->
+    <script src="script.js"></script>
+
+</body>
+</html>
